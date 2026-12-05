@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last Move Support and Privacy</title>
+<style>
+/* VOICE: plain, calm, official
+   IDEA: a printed app leaflet
+   PICTURE: the app's four-arrow mark
+   COLOUR and TYPE: the game's night blue with its arrow colours; system rounded type
+   LAYOUT: one readable column */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#121a33);--card:light-dark(#ffffff,#1b2547);--ink:light-dark(#18203d,#eef1ff);--muted:light-dark(#5b6487,#9aa6d1);--line:light-dark(#e3e6f0,#2b386a);--link:light-dark(#1f5fd6,#7fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 ui-rounded,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(24px,5vw,56px) 18px 64px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.mark{display:grid;grid-template-columns:1fr 1fr;gap:5px;width:64px;height:64px;flex:none}
+.mark i{border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-weight:900;font-size:17px}
+h1{font-size:clamp(30px,6vw,40px);line-height:1.05;margin:0}
+h1 span{color:#e0a400}
+header p{margin:4px 0 0;color:var(--muted)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 8px}
+nav a{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;font-weight:700;font-size:14px;color:var(--ink)}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:16px 0}
+h2{font-size:21px;margin:0 0 8px}
+h3{font-size:16px;margin:18px 0 4px}
+.muted{color:var(--muted);font-size:14px}
+a{color:var(--link)}
+.mail{font-weight:800;font-size:18px;overflow-wrap:anywhere}
+ul{padding-left:20px;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:700;border-top:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark" aria-hidden="true"><i style="background:#ff7a59">↑</i><i style="background:#3fb8ff">→</i><i style="background:#b07cff">←</i><i style="background:#35d39a">↓</i></div>
+    <div><h1>Last <span>Move</span></h1><p>Support and privacy policy</p></div>
+  </header>
+  <nav><a href="#support">Support</a><a href="#privacy">Privacy policy</a><a href="#ads">Ads and your choices</a></nav>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p>Questions, a purchase that didn't arrive, or found a bug? Email us and we'll get back to you.</p>
+    <p class="mail"><a href="mailto:passparty.support@gmail.com">passparty.support@gmail.com</a></p>
+    <h3>Common questions</h3>
+    <ul>
+      <li><b>My coins didn't arrive after buying.</b> Close and reopen the game. If they still aren't there, email us with the date of the purchase.</li>
+      <li><b>A video didn't give me my reward.</b> Rewards are given only when a video is watched to the end. If you watched it all and got nothing, email us with the time it happened.</li>
+      <li><b>Will I lose my progress if I change phones?</b> No. Progress is saved on your iPhone and, when iCloud is turned on, in your iCloud account, so it comes back when you sign in on a new iPhone with the same Apple ID.</li>
+      <li><b>Refunds</b> for purchases are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+    </ul>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy policy</h2>
+    <p class="muted">Last updated December 4, 2026</p>
+    <p>Last Move is a puzzle game. We don't run accounts or servers of our own, and we don't sell your information. The game uses a few services from Apple and Google, described below.</p>
+
+    <h3>What we collect ourselves</h3>
+    <p>Nothing. We don't receive your name, email, contacts, location or anything else about you.</p>
+
+    <h3>Your game progress</h3>
+    <p>Your levels, stars, coins and settings are stored on your device. If iCloud is turned on, a copy is kept in your own iCloud account by Apple so it can sync between your devices. We can't see it.</p>
+
+    <h3>Leaderboards (Game Center)</h3>
+    <p>If you're signed in to Game Center, your Game Center name and your scores (stars and levels reached) are sent to Apple's Game Center leaderboards, where other players can see them. You can hide yourself in the game's Settings with "Show me on leaderboards", and manage your profile in iPhone Settings → Game Center. Apple's privacy policy applies to Game Center.</p>
+
+    <h3>Purchases</h3>
+    <p>In-app purchases are processed by Apple. We never see your name, Apple ID or payment details. The game only receives confirmation from Apple that a purchase was completed, so it can add your coins.</p>
+
+    <h3 id="ads">Ads and your choices</h3>
+    <p>Last Move offers optional video ads. You choose to watch one in exchange for a reward such as free coins, an extra heart or more time. These ads are provided by Google AdMob.</p>
+    <p>To show and measure ads, Google's ads software in the app may collect:</p>
+    <table>
+      <tr><th>Data</th><th>Used for</th></tr>
+      <tr><td>Device identifiers, including Apple's Advertising Identifier (IDFA) if you allow tracking</td><td>Showing ads, limiting how often you see the same ad, measuring ads, preventing fraud</td></tr>
+      <tr><td>Approximate location from your IP address</td><td>Showing ads suitable for your region</td></tr>
+      <tr><td>Ad interactions, such as views and taps</td><td>Measuring ads and paying out rewards</td></tr>
+      <tr><td>Diagnostics, such as crash and performance data from the ads software</td><td>Keeping ads working</td></tr>
+    </table>
+    <ul>
+      <li><b>Tracking permission.</b> Before the first video, iPhone asks whether Last Move may track you across other companies' apps and websites. If you choose "Ask App Not to Track", ads still work but are less personalized. You can change this any time in iPhone Settings → Privacy &amp; Security → Tracking.</li>
+      <li><b>European Economic Area, UK and Switzerland.</b> You'll be asked for consent before personalized ads are shown. You can change your choice any time in the game: Settings → Ad privacy choices.</li>
+      <li>Learn how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+    </ul>
+
+    <h3>Children</h3>
+    <p>Last Move isn't directed at children under 13, and we don't knowingly collect personal information from children.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes, we'll update this page and the date above.</p>
+    <h3>Contact</h3>
+    <p>Email <a href="mailto:passparty.support@gmail.com">passparty.support@gmail.com</a> (address shown in full above, in case your email link doesn't open).</p>
+  </section>
+</main>
+</body>
+</html>
